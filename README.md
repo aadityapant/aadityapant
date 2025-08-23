@@ -15,7 +15,7 @@ Glad to see you here..
 - 🌱 I’m currently learning: **Power BI**
 - 📫 How to reach me: **professional.adityapant@gmail.com**
 - 👩‍💻 Pronouns: **he/him**
-- ⚡ Fun fact: **"Runs On Caffine. Gives Terrible Mileage. Guess Who?"**
+- ⚡ Fun fact: **"Runs On Caffeine."**
 
 ---
 
