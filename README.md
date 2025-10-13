@@ -4,7 +4,7 @@
   <a href="https://www.linkedin.com/in/aadityapant/">
     <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
-  <a href="https://aadityapant.eng/">
+  <a href="https://aadityapant.github.io/aditya-pant-on-display/">
     <img src="https://img.shields.io/badge/Website-Portfolio-3b82f6?style=for-the-badge" alt="Website" />
   </a>
 </p>
